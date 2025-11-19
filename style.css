@@ -1,0 +1,1533 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Font and background */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+/* Navbar container */
+.navbar {
+  width: 100%;
+background: rgba(255, 255, 255, 1);
+/* white background */
+  color: rgba(0, 0, 0, 1);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 0 40px;
+  width:1620px;
+  height:80px;
+  top:22px;
+  left: 100px;
+  radius:20px;
+  box-shadow: 0px 4px 84px 0px rgba(0, 0, 0, 0.13);
+  position: fixed;
+  z-index: 1000;
+}
+
+/* Logo part */
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+ margin-right: 60px;
+}
+.logo span {
+  color: #0dcaf0; /* light blue highlight */
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 1);
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+  color: #0dcaf0;
+  border-bottom: 2px solid #0dcaf0;
+  padding-bottom: 4px;
+}
+.blue-rectangle-design{
+    width: 700px;
+    height:600px;
+    position: relative;
+    margin: 0 auto;
+    margin-left: 1000px;
+    background-color: rgba(18,119,226,1);
+    /* clip-path: polygon(0 0, 100% 0, 100% 100%, 0 80%); */
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);
+}
+.star{
+    position: absolute;
+    top: 700px;
+    right: 300px;
+    z-index: 10;
+    transform: rotate(15deg);
+}
+.star i{
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+     font-size: 100px;
+}
+.hero-title {
+  /* Layout based on provided values */
+  position: absolute; /* Needed for top/left positioning */
+  top: 200px;
+  left: 150px;
+  width: 664px;
+  height: 231px; /* Note: height might be auto based on content and line-height */
+  
+  /* Typography */
+  font-family: 'Urbanist', sans-serif;
+  font-weight: 700; /* Bold */
+  font-size: 64px;
+  line-height: 100%; /* line-height: 100% of font-size (64px) */
+  letter-spacing: 0%; /* 0, which is normal */
+  
+  /* Color for the main text - assuming black/dark gray from the image */
+  color: #333333; /* Example dark color */
+  
+  /* Additional styling to manage the multi-line text flow * /* Allows the content to wrap */
+}
+
+/* Styling for the spanned word "Experiences" */
+.hero-title .highlight {
+  /* Using the same font details as the parent */
+  font-family: 'Urbanist', sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0%; 
+   background: linear-gradient(266.09deg, #9915EB 49.59%, #149CD2 100.32%);
+   -webkit-background-clip: text;
+   -webkit-background-clip: transparent;
+   color: transparent;
+}
+.hero-title:hover{
+  text-decoration: underline solid blue;
+}
+.hero-description {
+  /* Layout */
+  position: absolute;
+  left: 150px;
+  width: 536px;
+  top: 400px;
+margin-bottom: 0;
+padding-bottom: 0;
+   /* Note: height often ignored on text blocks unless display: block is used */
+  /* If using absolute positioning: top: 527px; left: 150px; */
+
+  /* Typography */
+  font-family: 'Poppins', sans-serif; /* You must link the Poppins font in your HTML */
+  font-weight: 400; /* Regular */
+  font-size: 18px;
+  line-height: 100%; /* Line height of 100% of font-size is usually too tight; consider 150% (1.5) */
+  letter-spacing: 0;
+
+  /* Color (assuming it's a dark color, not specified in the panel) */
+  /* color: #555555; */ 
+}
+.contact-button {
+  /* Box/Layout Properties */
+  display: block;
+  margin: 0 auto;
+  margin-top: -90px;
+  width: 180px; /* Horizontal: Hug (180px) */
+  height: 48px; /* Height: Hug (48px) */
+  border-radius: 48px; /* Radius: 48px (Pill shape) */
+  
+  /* Color (Blue/Gradient from the panel) */
+  background-color: rgba(0, 122, 255, 1); /* rgba(0, 122, 255, 1) is a bright blue */
+  color: white; /* Text color should be white for contrast */
+
+  /* Padding (Internal spacing) */
+  padding-top: 14px;
+  padding-right: 32px;
+  padding-bottom: 14px;
+  padding-left: 32px;
+  
+  /* Text alignment for the button text */
+  text-align: center; 
+  margin-left: 150px; 
+  /* Adjust line-height to center text vertically if needed (48px height - 14px top - 14px bottom = 20px space for line height) */
+  
+  /* Interaction & Aesthetics */
+  cursor: pointer; /* Indicates it's clickable */
+  border: none; /* Remove default button border */
+  text-decoration: none; /* If using an <a> tag */
+  
+  /* Shadow (Drop shadow from the panel) */
+  box-shadow: 0 24px 71px rgba(0, 0, 0, 0.33); /* x: 0, y: 24, blur: 71, spread: 0, color: rgba(0, 0, 0, 0.33) */
+}
+.contact-button::after {
+content: ">";
+margin-left: 9px;
+color: inherit;
+font-weight: bold;
+}
+/* --- Why Choose Us? Section Styles --- */
+
+.why-choose-us-section {
+    padding: 100px 0; /* மேல் மற்றும் கீழே உள்ள இடைவெளி */
+    text-align: center; /* தலைப்புகளை மையப்படுத்த */
+    /* நீங்கள் கொடுத்த படத்தில் background-ல் வெள்ளை நிறம் தெரிகிறது. */
+    /* background-color: #ffffff; */ 
+}
+.why-choose-us-section .highlight{
+  color:rgba(18, 119, 226, 1)
+}
+
+/* தலைப்பு: Why Choose Us? */
+.section-heading {
+    font-family: 'Urbanist', sans-serif; /* நீங்கள் கொடுத்த படத்தின் படி */
+    font-size: 42px; 
+    font-weight: 700; /* Bold */
+    color: #000000; /* கருப்பு நிறம் */
+    margin-bottom: 10px;
+}
+
+/* துணை தலைப்பு: Exceptional quality... */
+.section-description {
+    font-family: 'Urbanist', sans-serif; /* நீங்கள் கொடுத்த படத்தின் படி */
+    font-size: 24px;
+    font-weight: 400; /* Regular */
+    color: rgba(71, 71, 72, 1); /* சாம்பல் நிறம் */
+    margin-bottom: 50px;
+}
+
+/* மூன்று Boxes-ஐ வைக்க உதவும் Container */
+.features-container {
+    display: flex; /* Boxes-ஐ பக்கவாட்டில் காட்ட */
+    justify-content: center; /* Boxes-ஐ மையப்படுத்த */
+    gap: 30px; /* Boxes-க்கு நடுவே இடைவெளி */
+    padding: 0 50px; /* ஓரங்களில் சிறிது இடைவெளி */
+}
+
+/* ஒவ்வொரு Feature Box-க்கான Styles */
+.feature-box {
+    width: 330px; /* Box-இன் அகலம் (தேவைப்பட்டால் மாற்றலாம்) */
+    padding: 30px 20px;
+    border: 1px solid #e0e0e0; /* மெல்லிய எல்லைக் கோடு */
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* லேசான நிழல் */
+}
+
+/* ஐகானை சுற்றியுள்ள நீல வட்டம்/பாக்ஸ் */
+.icon-wrapper {
+    color: #007bff; /* நீல நிறம் */
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* தலைப்பு: Quality Assurance, 24/7 Support... */
+.feature-title {
+    font-family: 'Poppins', sans-serif; /* நீங்கள் கொடுத்த படத்தின் படி */
+    font-size: 20px;
+    font-weight: 600; /* SemiBold */
+    color: rgba(25, 26, 26, 1); /* டார்க் நிறம் */
+    margin-bottom: 10px;
+}
+
+/* விளக்கம் (Description) */
+.feature-text {
+    font-family: 'Poppins', sans-serif; /* நீங்கள் கொடுத்த படத்தின் படி */
+    font-size: 14px;
+    font-weight: 400; /* Regular */
+    color: #6c757d; /* சாம்பல் நிறம் */
+    line-height: 1.5;
+}
+/* --- About Us Section Styles --- */
+
+.about-us-section {
+    background-color: rgb(18, 18, 18); /* Dark background: rgba(18, 18, 18, 1) */
+    padding: 100px 0;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    /* Optional: Add the sparkle vector/icon here if possible */
+}
+
+/* Content Wrapper to handle layout */
+.about-content-wrapper {
+    display: flex;
+    justify-content: flex-end; 
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+/* Left side elements (5+ Experience, 4.8 Rating) */
+.side-elements {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 150px; 
+    position: absolute; 
+    left: 80px; 
+    top: 40%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+/* 5+ Experience Pill */
+.experience-pill {
+    background-color:#ffffff; /* Transparent white */
+    color:rgba(0,122,255,1);
+    font-family: 'Urbanist', sans-serif;
+    font-weight: 700; 
+    font-size: 24px; /* Around 24px based on image */
+    padding: 14px 25px;
+    border-radius: 48px; /* Pill shape */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 4.8 Rating Box */
+.rating-box {
+  position: relative;
+  top: 150px;
+  margin-left:350px;
+    background-color: #ffffff;
+    color: #121212;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 110px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rating-number {
+    font-family: 'Urbanist', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    display: block;
+    line-height: 1;
+}
+
+.rating-text {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 10px;
+    display: block;
+    line-height: 1;
+    
+}
+.rating-number::before{
+  font-family: "font awesome 5 free";
+  content: "\f005";
+  font-weight: 900;
+  color: gold;
+  margin-right: 5px;
+  font-size: 20px;
+}
+
+
+/* Right side content (Text and Buttons) */
+.text-content {
+    max-width: 850px;
+    margin-left: auto; /* Right side-க்கு தள்ள */
+    padding-left: 100px;
+}
+
+/* About us Tag */
+.about-us-tag {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 28px;
+    font-weight: 600; /* SemiBold */
+    color: #ffffff; 
+    margin-bottom: 25px;
+}
+
+/* Main Heading */
+.about-us-heading {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 42px;
+    font-weight: 700; /* Bold */
+    color: #ffffff; 
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+/* Tag/Pills Container */
+.tags-container {
+    display: flex;
+    flex-wrap: wrap; /* Tags-ஐ அடுத்த வரிக்கு செல்ல அனுமதிக்க */
+    gap: 15px; /* Tags-க்கு இடையே இடைவெளி */
+    margin-bottom: 40px;
+}
+
+.tag {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 48px; /* Pill shape */
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.tag:before{
+  font-family: "font awesome 5 free";
+  font-weight: 900;
+  content: "\f058";
+  margin-right: 8px;
+  font-size: 14px;
+  color: rgba(41, 204, 106, 1);
+
+}
+
+.blue-tag {
+    background-color: rgba(119, 121, 120, 0.5); /* Blue with transparency */
+    color: #ffffff;
+    border: 1px solid rgb(143, 143, 143);
+}
+.green-tag {
+    background-color: rgba(119, 121, 120, 0.5); /* Green with transparency */
+    color: #ffffff;
+    border: 1px solid rgb(143, 143, 143)
+}
+
+/* Pick Up Now Button */
+.pickup-button {
+    display: inline-block;
+    background-color: rgba(0, 122, 255, 1); /* Solid Blue */
+    color: #ffffff;
+    font-family: 'Urbanist', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 48px; /* Pill shape */
+    transition: background-color 0.3s;
+}
+
+.pickup-button:hover {
+    background-color: #0056b3; 
+}
+/* --- Our Services Section Styles --- */
+.our-services-section {
+    background-color: #f7f9fc; /* Light background based on images */
+    padding: 100px 0;
+    text-align: center;
+}
+
+.services-header {
+    margin-bottom: 50px;
+}
+
+.services-heading {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: rgba(25, 25, 25, 1); /* Dark text color */
+    margin-bottom: 10px;
+}
+
+.services-description {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: rgba(71, 71, 72, 1); /* Greyish text color */
+}
+
+/* --- Service Grid Layout --- */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 Columns in two rows */
+    gap: 30px; 
+    max-width: 1000px; 
+    margin: 0 auto 50px auto; /* 50px gap below grid */
+}
+
+.service-box {
+    width: 100%; /* Grid-ல் உள்ள Cell-ஐ நிரப்ப */
+    height: 350px; /* தோராயமான உயரம் */
+    padding: 20px;
+    border-radius: 34px; /* Corner Radius */
+    text-align: center;
+    
+    background-color: #e8ebf0; /* Default light background */
+    transition: transform 0.3s, box-shadow 0.3s;
+    
+    display: flex;
+    align-items: flex-end; /* Text-ஐ கீழே அடுக்க */
+    justify-content: center;
+}
+
+.service-title {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: rgba(25, 25, 25, 1);
+    margin-bottom: 20px;
+}
+
+/* Mouse Hover Effect */
+.service-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Adding Background Colors --- */
+#monitor-box {
+    background-color: rgba(237, 252, 251, 1); /* Light Blueish Green */
+    /* background-image: url('path/to/monitor-pic.jpg'); */ 
+    background-size: cover;
+}
+
+#desktop-box {
+    background-color: rgba(246, 231, 252, 1); /* Light Pink/Purple */
+    /* background-image: url('path/to/desktop-pic.jpg'); */
+    background-size: cover;
+}
+
+#laptop-box {
+    background-color: rgba(240, 245, 255, 1); /* Very light blue */
+}
+
+
+/* --- Button Style --- */
+.services-footer {
+    margin-top: 50px;
+}
+
+.book-consultation-button {
+    display: inline-block;
+    background-color: rgba(0, 122, 255, 1); /* Blue Color */
+    color: #ffffff;
+    font-family: 'Urbanist', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 48px; /* Pill shape */
+    transition: background-color 0.3s;
+}
+
+.book-consultation-button:hover {
+    background-color: #0056b3; 
+}
+/* --- Client Feedback Section Styles --- */
+
+.client-feedback-section {
+    padding: 100px 0;
+    text-align: center;
+    background-color: #ffffff; /* White background */
+}
+
+.feedback-header {
+    margin-bottom: 50px;
+}
+
+.feedback-heading {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 49.09px; /* Figma size */
+    font-weight: 600; /* SemiBold */
+    color: rgba(18, 119, 226, 1); /* Blue color from Figma */
+    margin-bottom: 5px;
+}
+
+.feedback-subheading {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: rgba(71, 71, 72, 1); 
+    line-height: 1.5;
+}
+
+/* Testimonials Layout */
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between testimonial boxes */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonial-box {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    text-align: left;
+    max-width: 450px;
+    position: relative;
+    border: 1px solid #eee; /* Light border */
+}
+
+.quote-icon {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 48px;
+    font-weight: 900;
+    color: rgba(18, 119, 226, 1); /* Blue color */
+    line-height: 1;
+    opacity: 0.8;
+}
+
+.client-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.client-avatar {
+    width: 86px; /* Figma: 85.91px */
+    height: 86px;
+    border-radius: 50%;
+    background-color: #d8d8d8; /* Placeholder for image */
+    margin-right: 15px;
+}
+
+.client-name {
+    font-family: 'Public Sans', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.client-title {
+    font-family: 'Public Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #666;
+    margin: 0;
+}
+
+.testimonial-text {
+    font-family: 'Public Sans', sans-serif;
+    font-size: 19.64px; /* Figma size */
+    font-weight: 400;
+    color: rgba(54, 58, 61, 1); /* Gray color from Figma */
+    line-height: 1.5;
+}
+
+/* Carousel Navigation Dots */
+.carousel-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 8px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.dot.active {
+    background-color: rgba(0, 122, 255, 1); /* Active blue dot */
+}
+
+.arrow-nav {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgba(0, 122, 255, 1);
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+
+/* --- 20% Offer Banner Section Styles --- */
+
+.offer-banner-section {
+    padding: 60px 0;
+    margin-top: 50px; /* Separator from feedback section */
+}
+
+.offer-content {
+    /* Gradient Color from Figma: Purple to Pink/Red */
+    background: linear-gradient(90deg, rgba(96, 11, 200, 1) 0%, rgba(173, 2, 59, 1) 100%); 
+    
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 36.82px; /* Figma: 36.82px */
+    padding: 40px;
+    text-align: left;
+    color: #ffffff;
+}
+
+.offer-heading {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.offer-description {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 25px;
+    max-width: 70%;
+}
+
+.offer-button {
+    display: inline-block;
+    background-color: #ffc107; /* Yellow/Gold for contrast */
+    color: #333;
+    font-family: 'Urbanist', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 48px; /* Pill shape */
+    transition: background-color 0.3s;
+}
+.offer-button::after{
+  content: ">";
+  margin-left: 5px;
+}
+
+.offer-button:hover {
+    background-color: #e0a800; 
+}
+/* --- 1. CORE LAYOUT (Grid for Horizontal Structure) --- */
+
+/* The main dark blue container (Rectangle 4290) */
+.form-wrapper {
+    background-color: rgba(16, 50, 124, 1);
+    width: 100%;
+    height: 936px; /* Figma Height */
+    
+    /* Content-ஐ மையப்படுத்த */
+    display: flex;
+    justify-content: center; /* Horizontally center */
+    align-items: center; /* Vertically center */
+
+    position: relative; 
+    overflow: hidden; 
+    padding: 0;
+}
+
+/* Container holding the Side Content and the Form Content */
+.main-content-area {
+    display: grid;
+    /* Column 1 (Rating area): 300px width. Column 2 (Form area): 500px width. */
+    grid-template-columns: 300px 500px; 
+    gap: 70px; /* Space between the two columns */
+    width: 870px; /* (300 + 500 + 70) */
+    max-width: 90%; 
+    
+    /* Align all elements to the top of the grid row */
+    align-items: flex-start; 
+    
+    /* Adjust vertical position of the entire block to center it visually */
+    margin-top: -50px; 
+}
+
+/* Left Column: Side Content (Rating Box, Button) */
+.side-content {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-end; /* Align rating box/button to the right edge of its 300px column */
+    gap: 30px; 
+    
+    /* Pushes the content down to align with the form's inputs */
+    padding-top: 150px; 
+}
+
+/* Right Column: Form Content */
+.form-content {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Decorative Star - Positioned absolutely inside the wrapper but visually near the form */
+.decorative-star {
+    position: absolute; 
+    /* Adjust these based on your screen size */
+    left: 25%; 
+    top: 250px; 
+    z-index: 5;
+    /* Placeholder for the actual star appearance */
+    width: 30px; 
+    height: 30px;
+}
+
+
+/* --- 2. FORM STYLING (Typography and Inputs) --- */
+
+/* "Get In Touch" Title */
+.form-title {
+    font-family: 'Urbanist', sans-serif;
+    font-weight: 600; /* SemiBold */
+    font-size: 40px;
+    color: rgba(255, 255, 255, 1); /* White */
+    line-height: 100%;
+    letter-spacing: -2%;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+/* Subtitle */
+.form-subtitle {
+    font-family: 'Urbanist', sans-serif;
+    font-weight: 400; /* Regular */
+    font-size: 24px;
+    color: rgba(255, 255, 255, 1); /* White */
+    opacity: 0.8;
+    line-height: 100%;
+    letter-spacing: -1%;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+/* Input Fields */
+.form-input {
+    background-color: transparent; 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 1);
+    padding: 15px;
+    border-radius: 4px; 
+    width: 100%; 
+    box-sizing: border-box; 
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-family: 'Urbanist', sans-serif;
+}
+
+/* Submit Button */
+.submit-button {
+    background-color: #F89E33; /* Orange color */
+    color: white; 
+    border: none;
+    padding: 12px 24px;
+    border-radius: 24px; 
+    font-family: 'Urbanist', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+
+/* --- 3. SIDE CONTENT STYLING (Rating Box & Button) --- */
+
+/* Rating Box */
+.rating-box {
+    /* REMOVED: position: absolute; */
+    background-color: rgba(255, 255, 255, 1); 
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    width: 250px; 
+    text-align: center;
+    top: -100px;
+}
+
+/* Overall Rating Number */
+.overall-rating {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+/* Star Icon in the rating box */
+.star-icon {
+    color: #FF9800; 
+    font-size: 18px;
+    margin-left: 1px;
+}
+
+/* Review Count */
+.review-count {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* Progress Bars */
+.star-breakdown-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.star-label {
+    font-size: 12px;
+    color: #333;
+    width: 15px;
+    text-align: right;
+    margin-right: 5px;
+}
+
+.progress-bar-container {
+    flex-grow: 1;
+    background-color: #eee;
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, rgb(185, 54, 241), rgb(67, 255, 1)); 
+    border-radius: 3px;
+}
+
+/* Feel Free Button */
+.feel-free-button {
+    position: absolute;
+    background-color: white; 
+    color: rgba(18, 119, 226, 1); 
+    border: 1px solid rgba(18, 119, 226, 1); 
+    padding: 10px 20px;
+    border-radius: 17px; 
+    font-family: 'Urbanist', sans-serif;
+    font-weight: 700; 
+    font-size: 28px;
+    cursor: pointer;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: inline-flex; 
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, color 0.3s;
+    margin-top: 400px;
+    margin-left: -600px;
+}
+/* --- FOOTER SECTION STYLING --- */
+
+.main-footer {
+    /* Background Color: rgba(23, 23, 24, 1) or #171718 */
+    background-color: rgba(23, 23, 24, 1);
+    color: white;
+    padding: 100px 0; 
+    font-family: 'Urbanist', sans-serif;
+}
+
+.footer-container {
+    /* Use CSS Grid for the 4-column layout */
+    display: grid;
+    /* Defines 4 columns: Approx ratios 3fr 1.5fr 2fr 3fr */
+    grid-template-columns: 3fr 1.5fr 2fr 3fr; 
+    gap: 40px; 
+    
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    align-items: flex-start;
+}
+
+/* Common style for all columns */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    color: rgba(255, 255, 255, 0.7); 
+}
+
+/* Heading style (Pages, Service, Contact, Social media) */
+.footer-heading {
+    color: white; 
+    font-weight: 700; 
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+/* Column 1: Info/Ipsum text */
+.white-box-placeholder {
+    width: 150px; 
+    height: 35px; 
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+.footer-ipsum-text {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Links List */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: inherit; 
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+/* --- COLUMN 4: CONTACT AND SOCIAL MEDIA SIDE-BY-SIDE FIX --- */
+
+.footer-col-contact {
+    /* The column remains flexible vertically, but the content inside is horizontal */
+}
+
+/* CRITICAL: Wrapper to align Contact and Social Media horizontally */
+.contact-social-wrapper {
+    display: flex; 
+    flex-direction: row; 
+    gap: 30px; /* Space between Contact details and Social media icons */
+    width: 100%;
+}
+
+.contact-details-box {
+    flex-shrink: 0; /* Prevents contact box from shrinking */
+}
+
+.social-details-box {
+    flex-grow: 1; /* Allows social media box to take available space */
+}
+
+/* Contact Info Text */
+.contact-info p, .contact-info address {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-style: normal; 
+}
+
+/* Social Heading (Ensure no extra margin is pushing it down) */
+.social-heading {
+    /* Override old margins that pushed it below contact info */
+    margin-top: 0; 
+    margin-bottom: 24px;
+}
+
+/* Social Icons */
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    color: rgba(255, 255, 255, 0.7); 
+    font-size: 20px;
+    transition: color 0.3s;
+}
+/* --- PRODUCT LISTING PAGE LAYOUT --- */
+
+.product-listing-page {
+    /* Background should be white or light (like the form background) */
+    background-color: white; 
+    padding: 50px 0 100px 0; /* Padding for the top and bottom of the section */
+}
+
+.page-container {
+    display: grid;
+    /* Grid layout: 250px for sidebar, 1fr for the rest of the products */
+    grid-template-columns: 250px 1fr;
+    gap: 40px; 
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- CATEGORY SIDEBAR --- */
+.category-sidebar {
+    padding-top: 20px; /* Space from the top edge */
+}
+
+.sidebar-heading {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.category-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.category-list li a {
+    display: block;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #555;
+    text-decoration: none;
+    transition: color 0.2s, font-weight 0.2s;
+}
+
+.category-list li a.active-category,
+.category-list li a:hover {
+    color: rgba(18, 119, 226, 1); /* Blue color for active/hover */
+    font-weight: 600;
+}
+
+/* --- PRODUCT GRID --- */
+.product-grid-container {
+    /* Shows products in 3 columns */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+}
+
+.product-card {
+    /* A single product box */
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.product-image-box {
+    width: 100%;
+    height: 150px; /* Fixed height for image area */
+    background-color: #f8f8f8;
+    margin-bottom: 15px;
+    /* You need to style the actual image within this box */
+}
+
+.product-name {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: rgba(16, 50, 124, 1); /* Dark blue color */
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.offer-tag {
+    /* The small green 20% box */
+    display: inline-block;
+    background-color: #4CAF50; /* Green color */
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+}
+ 
+.category-sidebar {
+    /* Dimensions and Position from image 0e41e22d (Approximate based on 253px x 431px) */
+    width: 253px; /* Use 100% in a responsive column */
+    height: 400px;
+    top: 300px; 
+    border-radius: 12px;
+    background-color: rgba(231, 241, 252, 1); /* Foundation/Blue/blue-50 */
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    margin-top: 6rem;
+}
+.category-sidebar h5{
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    border: 1px;
+    border-color:rgba(184, 184, 184, 1);
+    text-align: center;
+}
+
+.category-list {
+    padding: 0;
+    margin: 0;
+}
+
+.category-item {
+    padding: 8px 15px;
+    margin: 4px 0;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    transition: background-color 0.2s;
+}
+
+.category-item:hover {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.category-item.active {
+    background-color: #fff; /* White background for active item */
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* CATEGORY SIDEBAR STYLES */
+.category-sidebar {
+    /* Background and border matching the mockup */
+    background-color: rgba(231, 241, 252, 1); 
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.category-sidebar h5 {
+    padding-bottom: 8px;
+    margin-bottom: 0;
+}
+
+.category-list {
+    padding: 0;
+    margin: 0;
+}
+
+.category-item {
+    padding: 10px 15px;
+    margin: 0; 
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    transition: background-color 0.2s;
+    display: block; 
+}
+
+.category-item.active {
+    background-color: #fff; /* White background for active item */
+    font-weight: bold;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* PRODUCT CARD STYLES */
+.product-card {
+    padding-bottom: 5px;
+    background-color: #fff;
+    border: 1.43px solid rgba(229, 229, 229, 1); 
+    border-radius: 11.43px; 
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    height: 100%; 
+    text-align: center;
+    margin-top: 6rem;
+}
+
+.product-card img {
+    max-width: 80%;
+    margin-top: 15px;
+    height: 150px; 
+    object-fit: contain;
+}
+
+.product-details {
+    text-align: left;
+    padding-top: 1px;
+    padding-bottom: 5px;
+    text-align: left;
+}
+
+.product-name {
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.product-type {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.current-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #007bff;
+    margin-right: 5px;
+}
+
+.original-price {
+    font-size: 14px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.discount-badge {
+    background-color: #28a745;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+/* --- PRODUCT DETAILS PAGE STYLES --- */
+
+
+.main-product-image {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 5rem;
+}
+
+/* Product Info Section */
+.product-info {
+    /* Background white, like the mockup */
+    background-color: #fff;
+    margin-top: 5rem;
+}
+
+.product-title {
+    font-size: 1.5rem; /* H1-ஐ விட சற்று சிறிய தலைப்பு */
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+/* Price Styles */
+.price-section {
+    margin-top: 10px;
+}
+
+.current-price-lg {
+    font-size: 2.2rem; /* பெரிய விலை எழுத்து */
+    font-weight: bold;
+    color: #007bff; /* Blue */
+    margin-right: 10px;
+}
+
+.original-price-lg {
+    font-size: 1.2rem;
+    color: #999;
+    text-decoration: line-through;
+}
+
+/* Availability Status */
+.availability {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.in-stock {
+    color: #28a745; /* Green */
+    font-weight: bold;
+}
+
+/* Color Circles */
+.color-options .color-circle {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-right: 8px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.color-options .color-circle.active {
+    border: 3px solid #000; /* Active color selection */
+}
+
+/* Tabs Styling (Description/Specification) */
+.product-tabs {
+    border-bottom: 2px solid #e9ecef; /* Light gray line at the bottom */
+}
+
+.product-tabs .nav-link {
+    color: #777;
+    border: none;
+    font-weight: 500;
+}
+
+.product-tabs .nav-link.active {
+    color: #007bff; /* Active tab color */
+    border-bottom: 2px solid #007bff;
+    background-color: transparent;
+}
+
+.description-content {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-top: none; /* Tab line-உடன் ஒட்டாமல் இருக்க */
+    border-radius: 0 0 5px 5px;
+}
+
+/* Related Products Section */
+.related-products h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-card-small {
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.product-card-small img {
+    /* Related Product image size */
+    max-height: 80px;
+}
+
+.small-name {
+    font-size: 13px;
+    margin-bottom: 2px;
+}
+
+.small-price {
+    font-weight: bold;
+    color: #007bff;
+}
+/* --- CONTACT US SECTION STYLES (Get in Touch) --- */
+
+.contact-us-section {
+    padding: 20px;
+    background-color: #f8f9fa; /* Light background matching the image */
+    
+}
+
+/* Header Text Styles */
+.contact-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #007bff; /* Blue color for the main title */
+    margin-bottom: 0.5rem;
+}
+
+.contact-subtitle {
+    font-size: 0.95rem;
+    color: #555;
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+/* Form Input Styles */
+.contact-form {
+    max-width: 500px; /* Form-ஐ மையப்படுத்த (image-இன்படி) */
+}
+
+.form-label {
+    font-size: 0.9rem;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Input Fields (Name, Email, Phone) */
+.contact-input {
+    border: none;
+    border-bottom: 1px solid #ccc; /* Only bottom border visible */
+    border-radius: 0;
+    padding-left: 0;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    background-color: transparent; /* Transparent background */
+}
+
+.contact-input:focus {
+    box-shadow: none;
+    border-color: #007bff; /* Highlight blue on focus */
+}
+
+/* Dropdown Arrow Fix */
+.contact-input.dropdown-arrow {
+    /* To hide the default select arrow and make it look like the mockup */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%236c757d' class='bi bi-chevron-down' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px 12px;
+}
+
+
+/* Send Button */
+.contact-send-btn {
+    background-color: #007bff;
+    border-color: #007bff;
+    padding: 10px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    width: 250px; /* Width matching the image */
+}
+
+/* --- Contact Details (Bottom Row) Styles --- */
+
+.contact-details-row {
+    border-top: 1px solid #eee; /* Separator line above details */
+}
+
+.contact-item {
+    padding: 10px;
+}
+
+.contact-icon {
+    font-size: 1.5rem;
+    color: #007bff; /* Icon color */
+}
+
+.info-label {
+    font-size: 0.8rem;
+    color: #777;
+    text-transform: uppercase;
+}
+
+.info-detail {
+    font-size: 1rem;
+    color: #333;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Location detail wraps into multiple lines in the mockup */
+.contact-item:last-child .info-detail {
+    white-space: normal;
+}
+.page-title-section{
+    background-color:rgba(13, 84, 160, 1);
+    padding: 50px 30px;
+    text-align: center;
+}
+.page-title{
+   margin-top: 50px;
+    font-size: 36px;
+    font-weight: 500;
+    color: white;
+}
+.breadcrumbs a{
+    margin: 0;
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+}
+.links{
+    margin-top: 150px;
+    margin-left: 10px;
+}
+.links a{
+    text-decoration: none;
+    color: #000;
+}
